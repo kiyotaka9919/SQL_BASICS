@@ -1,7 +1,7 @@
 CREATE DATABASE college;
 
 USE college;
-
+DROP DATABASE IF EXISTS db_name;
 CREATE TABLE student(
 id INT PRIMARY KEY,
 name VARCHAR(50),
@@ -9,3 +9,8 @@ age INT NOT NULL
 );
 
 INSERT INTO student VALUES(1,"aditya",24);
+INSERT INTO student VALUES(2,"AMAN",26);
+
+SELECT * FROM student;
+
+SHOW DATABASES;
