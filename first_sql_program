@@ -14,3 +14,5 @@ INSERT INTO student VALUES(2,"AMAN",26);
 SELECT * FROM student;
 
 SHOW DATABASES;
+INSERT INTO student(id,name,age)VALUES(
+
