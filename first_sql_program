@@ -16,6 +16,6 @@ SELECT * FROM student;
 SHOW DATABASES;
 INSERT INTO student(id,name,age)VALUES(
 (3,"AMIT",33),
-()
+(4,"MANU",34),
 )
 
