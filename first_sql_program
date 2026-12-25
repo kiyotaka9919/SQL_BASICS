@@ -19,4 +19,5 @@ INSERT INTO student(id,name,age)VALUES(
 (4,"MANU",34),
 (5,"SNEHA",23)
 );
+SELECT * FROM student;
 
