@@ -30,3 +30,20 @@ WHERE city="mumbai";
 
 SELECT * FROM student 
 WHERE  city="mumbai" AND marks>80;
+
+
+SELECT * FROM student 
+WHERE  marks+10>100;
+
+SELECT * FROM student 
+WHERE  marks BETWEEN 80 AND 90;
+
+SELECT * FROM student 
+WHERE  city IN("mumbai","delhi","gurgaon");
+
+SELECT * FROM student 
+WHERE  city NOT IN("mumbai","delhi","gurgaon");
+
+
+SELECT * FROM student 
+LIMIT 3;
