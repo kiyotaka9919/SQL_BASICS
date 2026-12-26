@@ -20,3 +20,8 @@ VALUES
 (106,"farah",82,"B","delhi");
 
 Select * from student;
+
+SELECT name,marks FROM student;
+
+SELECT DISTINCT city  FROM student;
+
