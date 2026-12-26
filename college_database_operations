@@ -25,3 +25,8 @@ SELECT name,marks FROM student;
 
 SELECT DISTINCT city  FROM student;
 
+SELECT * FROM student 
+WHERE city="mumbai";
+
+SELECT * FROM student 
+WHERE  city="mumbai" AND marks>80;
