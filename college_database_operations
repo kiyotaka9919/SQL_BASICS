@@ -85,4 +85,20 @@ FROM student
 GROUP BY city 
 ORDER BY AVG(marks);
 
+SELECT grade,COUNT(rollno)
+FROM student
+GROUP BY grade;
+
+SELECT city,count(rollno)
+FROM student
+GROUP BY city
+HAVING MAX(marks)>90;
+
+SELECT city
+FROM student
+WHERE grade="A"
+GROUP BY city
+HAVING MAX(marks)>90
+ORDER BY city ASC;
+
 
