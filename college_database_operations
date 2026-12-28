@@ -17,7 +17,8 @@ VALUES
 (103,"Chetan",85,"B","mumbai"),
 (104,"dhruv",96,"A","delhi"),
 (105,"emanuel",12,"F","delhi"),
-(106,"farah",82,"B","delhi");
+(106,"farah",82,"B","delhi"),
+(107,"aditi",81,"C","jaipur");
 
 Select * from student;
 
