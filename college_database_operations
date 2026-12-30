@@ -162,6 +162,45 @@ SELECT * FROM student;
 DELETE FROM student
 where marks<75;
 
+
+ALTER TABLE student
+ADD COLUMN age INT;
+
+ALTER TABLE student
+DROP COLUMN age ;
+
+SELECT * FROM student;
+
+ALTER TABLE student
+ADD COLUMN age INT NOT NULL DEFAULT 19;
+
+ALTER TABLE student
+MODIFY  age VARCHAR(2); 
+
+INSERT INTO student
+(rollno,name,marks,age)
+VALUES
+(108,"GARGI",68,100);
+
+ALTER TABLE student
+CHANGE age stu_age INT;
+
+
+INSERT INTO student
+(rollno,name,marks,stu_age)
+VALUES
+(108,"GARGI",68,100);
+
+SELECT * FROM student;
+
+ALTER TABLE student
+DROP COLUMN stu_age;
+
+
+ALTER TABLE student
+RENAME TO stu;
+
+
 SELECT * FROM student;
 
 
