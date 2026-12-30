@@ -10,6 +10,45 @@ grade VARCHAR(1),
 city VARCHAR(20)
 );
 
+
+CREATE TABLE dept(
+id INT PRIMARY KEY,
+name VARCHAR(20)
+);
+
+INSERT INTO dept
+VALUES
+(101,"ENGLISH"),
+(102,"IT");
+
+UPDATE dept
+SET id=105
+WHERE id=102;
+
+UPDATE dept
+SET id=106
+WHERE id=101;
+
+SELECT * FROM dept;
+
+CREATE TABLE teacher(
+id INT PRIMARY KEY,
+name VARCHAR(50),
+dept_id INT,
+FOREIGN KEY(dept_id) REFERENCES dept(id)
+ON UPDATE CASCADE
+ON DELETE CASCADE
+);
+
+DROP TABLE teacher;
+INSERT INTO teacher
+VALUES
+(101,"ADAM",101),
+(102,"EVE",102);
+
+SELECT * FROM teacher;
+
+
 INSERT INTO student(rollno,name,marks,grade,city)
 VALUES
 (101,"Anil",78,"C","pune"),
@@ -17,8 +56,7 @@ VALUES
 (103,"Chetan",85,"B","mumbai"),
 (104,"dhruv",96,"A","delhi"),
 (105,"emanuel",12,"F","delhi"),
-(106,"farah",82,"B","delhi"),
-(107,"aditi",81,"C","jaipur");
+(106,"farah",82,"B","delhi");
 
 Select * from student;
 
@@ -125,4 +163,5 @@ DELETE FROM student
 where marks<75;
 
 SELECT * FROM student;
+
 
