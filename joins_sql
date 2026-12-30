@@ -41,3 +41,25 @@ SELECT * FROM
 student
 INNER JOIN course 
 ON student.id=course.id;
+
+
+SELECT * 
+FROM student as s
+LEFT JOIN course as c
+ON s.id=c.id;
+
+SELECT * FROM
+student as a
+RIGHT JOIN course as b 
+ON a.id=b.id;
+
+
+SELECT * 
+FROM student as s
+LEFT JOIN course as c
+ON s.id=c.id
+UNION
+SELECT * FROM
+student as a
+RIGHT JOIN course as b 
+ON a.id=b.id;
