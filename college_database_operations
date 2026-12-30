@@ -102,4 +102,27 @@ GROUP BY city
 HAVING MAX(marks)>90
 ORDER BY city ASC;
 
+UPDATE student
+SET grade="O"
+WHERE grade="A";
+
+
+UPDATE student
+SET grade="A"
+WHERE marks>85;
+
+UPDATE student
+SET grade="O"
+WHERE marks BETWEEN 80 AND 90;
+
+
+UPDATE student
+SET marks=marks+1;
+
+SELECT * FROM student;
+
+DELETE FROM student
+where marks<75;
+
+SELECT * FROM student;
 
