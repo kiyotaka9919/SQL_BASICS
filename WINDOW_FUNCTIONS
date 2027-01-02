@@ -1,0 +1,6 @@
+SELECT dem.first_name,dem.last_name,gender,salary,
+SUM(salary) 
+OVER(PARTITION BY gender ORDER BY dem.employee_id) as rolling_sum
+FROM employee_demographics as dem
+JOIN employee_salary as sal
+ON dem.employee_id=sal.employee_id;
